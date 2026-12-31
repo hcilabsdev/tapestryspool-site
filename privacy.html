@@ -3,24 +3,125 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>TapestrySpool Privacy Policy</title>
+  <title>TapestrySpool — Privacy Policy</title>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #FAF6EE; color: #241F1A; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.65; }
-    h1, h2 { font-family: Georgia, serif; }
-    a { color: #C85A3F; }
+    :root {
+      --bg: #FAF8F4;
+      --card: #FFFFFF;
+      --ink: #1C1C1E;
+      --muted: #6B6861;
+      --border: rgba(28, 28, 30, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Roboto", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    .back {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    h1 {
+      font-family: Georgia, "New York", serif;
+      font-size: 34px;
+      margin: 14px 0 6px;
+    }
+    .updated {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      font-family: Georgia, "New York", serif;
+      font-size: 20px;
+      margin-top: 0;
+    }
+    a { color: var(--ink); }
+    footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    footer a {
+      color: var(--ink);
+      margin: 0 10px;
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
-  <h1>TapestrySpool Privacy Policy</h1>
-  <p><strong>Effective Date:</strong> December 27, 2026</p>
-  <p>TapestrySpool is an offline-first iPhone puzzle game published by HCI Labs (<code>com.hcilabs.tapestryspool</code>).</p>
-  <h2>Data Stored On Your Device</h2>
-  <p>Your tapestry progress, daily streaks, booster inventory, notification reminder schedule, and theme selections are stored locally on your iPhone using Apple's standard UserDefaults storage.</p>
-  <h2>Advertising &amp; App Tracking Transparency</h2>
-  <p>TapestrySpool uses Google AdMob for optional rewarded videos and light interstitial ads (which can be permanently removed with TapestrySpool Pro). We request regional consent via Google UMP where required and ask for App Tracking Transparency permission only after your first cleared tapestry.</p>
-  <h2>In-App Purchases &amp; Game Center</h2>
-  <p>Purchases are processed securely by Apple via StoreKit 2. Optional Game Center leaderboards are handled directly by Apple's GameKit framework.</p>
-  <h2>Contact</h2>
-  <p>Questions? Reach us at <a href="mailto:support@tapestryspool.hcilabs.com">support@tapestryspool.hcilabs.com</a>.</p>
+  <div class="wrap">
+    <a class="back" href="index.html">&larr; Back to TapestrySpool</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective Date: December 30, 2026</p>
+
+    <div class="card">
+      <h2>1. Summary</h2>
+      <p>TapestrySpool (<code>com.hcilabs.tapestryspool</code>) is designed to be privacy-first. Woven tapestries are generated 100% locally on your device, and we do not require account registration or operate personal user-data servers.</p>
+    </div>
+
+    <div class="card">
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>Your tapestry progress, Daily and Endless streaks, booster inventory, reminder schedule, difficulty preference, and theme selections are stored locally on your device using Apple's standard <code>UserDefaults</code> storage (and App Group storage solely to display your Daily Tapestry streak in the Home Screen Widget). This data never leaves your device unless you opt into Apple Game Center or enable device backups.</p>
+    </div>
+
+    <div class="card">
+      <h2>3. In-App Purchases (Apple StoreKit 2)</h2>
+      <p>Optional one-time purchases (TapestrySpool Pro, Starter Pack, Booster Packs, and Theme Packs) are processed entirely by Apple via StoreKit 2. We never receive or store your payment card or Apple Account billing details.</p>
+    </div>
+
+    <div class="card">
+      <h2>4. Advertising, Regional Consent (UMP) &amp; App Tracking Transparency</h2>
+      <p>The free version of TapestrySpool may display optional rewarded video ads and light, frequency-capped interstitial ads provided by Google AdMob. TapestrySpool Pro removes all forced interstitial ads permanently.</p>
+      <p>In accordance with Google's User Messaging Platform (UMP) for regional privacy regulations (including GDPR, UK GDPR, and US state privacy laws), as well as Apple's App Tracking Transparency (ATT), we request consent only after your first solved tapestry before starting advertising personalization. Manage tracking anytime in iOS <strong>Settings &rarr; Privacy &amp; Security &rarr; Tracking</strong>, and where applicable, update consent directly inside TapestrySpool under <strong>Settings &rarr; Manage Privacy Preferences</strong>.</p>
+      <p>Learn more about how Google handles advertising data at <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google's Advertising Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>5. Privacy-First Anonymous Product Analytics</h2>
+      <p>To understand aggregate gameplay health and feature usage (such as tapestry completion rates and store visits), TapestrySpool sends lightweight, strictly anonymous product events to <strong>PostHog</strong> (US Cloud) using a random, per-install hashed token. We disable user profiles, discard client IP addresses at ingestion, and never collect personal information, account IDs, or advertising identifiers in analytics.</p>
+    </div>
+
+    <div class="card">
+      <h2>6. Leaderboards (Apple Game Center)</h2>
+      <p>If you choose to sign in to Apple Game Center, your Endless progress, best score, and streaks may be submitted to leaderboards managed under <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apple's Privacy Policy</a>.</p>
+    </div>
+
+    <div class="card">
+      <h2>7. Children's Privacy</h2>
+      <p>TapestrySpool does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction). If you believe personal information has been shared inadvertently, please contact us so we can address it promptly.</p>
+    </div>
+
+    <div class="card">
+      <h2>8. Contact</h2>
+      <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:support@tapestryspool.hcilabs.com">support@tapestryspool.hcilabs.com</a>.</p>
+    </div>
+
+    <footer>
+      <p>
+        <a href="index.html">Home</a>
+        <a href="support.html">Support &amp; FAQ</a>
+      </p>
+      <p>&copy; 2026 HCI Labs. All rights reserved.</p>
+    </footer>
+  </div>
 </body>
 </html>
